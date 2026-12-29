@@ -2,7 +2,7 @@
 
 # `translations`
 
-![translations](https://translations.sola-9ee.workers.dev/badge)
+![translations](https://api.sola.qzz.io/badge)
 
 **A comprehensive collection of open Bible translations in USFM format.**
 
